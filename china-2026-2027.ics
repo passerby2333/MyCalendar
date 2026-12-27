@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//passerby2333//2026-2027 China Holiday Calendar//ZH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:2026-2027中国节假日·调休·二十四节气·世界节
- 日
+X-WR-CALNAME:2026-2027 中国节假日 · 调休 · 二十四节气 · 世
+ 界节日
 X-WR-CALDESC:依据国务院办公厅国办发明电〔2025〕7号与〔202
  6〕10号；含调休补班、二十四节气（北京时间）及世界
  主要节日；不含党政纪念节日。
@@ -12,10 +12,10 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-01-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260104
-SUMMARY:元旦·放假
+SUMMARY:元旦 · 放假
 DESCRIPTION:2026年元旦放假：1月1日（周四）至1月3日（周六
  ），共3天。\n官方安排：1月1日（周四）至3日（周六）
  放假调休，共3天。1月4日（周日）上班。\n依据：国务
@@ -29,10 +29,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-02-15@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260224
-SUMMARY:春节·放假
+SUMMARY:春节 · 放假
 DESCRIPTION:2026年春节放假：2月15日（周日）至2月23日（周
  一），共9天。\n官方安排：2月15日（农历腊月二十八、
  周日）至23日（农历正月初七、周一）放假调休，共9天
@@ -47,10 +47,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-04-04@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260407
-SUMMARY:清明节·放假
+SUMMARY:清明节 · 放假
 DESCRIPTION:2026年清明节放假：4月4日（周六）至4月6日（周
  一），共3天。\n官方安排：4月4日（周六）至6日（周一
  ）放假，共3天。\n依据：国务院办公厅关于2026年部分节
@@ -64,10 +64,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-05-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260506
-SUMMARY:劳动节·放假
+SUMMARY:劳动节 · 放假
 DESCRIPTION:2026年劳动节放假：5月1日（周五）至5月5日（周
  二），共5天。\n官方安排：5月1日（周五）至5日（周二
  ）放假调休，共5天。5月9日（周六）上班。\n依据：国
@@ -81,10 +81,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-06-19@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260622
-SUMMARY:端午节·放假
+SUMMARY:端午节 · 放假
 DESCRIPTION:2026年端午节放假：6月19日（周五）至6月21日（
  周日），共3天。\n官方安排：6月19日（周五）至21日（
  周日）放假，共3天。\n依据：国务院办公厅关于2026年部
@@ -98,10 +98,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-09-25@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260928
-SUMMARY:中秋节·放假
+SUMMARY:中秋节 · 放假
 DESCRIPTION:2026年中秋节放假：9月25日（周五）至9月27日（
  周日），共3天。\n官方安排：9月25日（周五）至27日（
  周日）放假，共3天。\n依据：国务院办公厅关于2026年部
@@ -115,10 +115,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-holiday-2026-10-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261008
-SUMMARY:国庆节·放假
+SUMMARY:国庆节 · 放假
 DESCRIPTION:2026年国庆节放假：10月1日（周四）至10月7日（
  周三），共7天。\n官方安排：10月1日（周四）至7日（周
  三）放假调休，共7天。9月20日（周日）、10月10日（周
@@ -132,10 +132,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-01-04@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
-SUMMARY:调休补班·元旦（周日上班）
+SUMMARY:调休补班 · 元旦（周日上班）
 DESCRIPTION:调休补班提醒：因元旦放假调休，本日（1月4日
  ，周日）需上班。\n依据：国务院办公厅关于2026年部分
  节假日安排的通知（国办发明电〔2025〕7号，2025年11月4
@@ -148,10 +148,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-02-14@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
-SUMMARY:调休补班·春节（周六上班）
+SUMMARY:调休补班 · 春节（周六上班）
 DESCRIPTION:调休补班提醒：因春节放假调休，本日（2月14日
  ，周六）需上班。\n依据：国务院办公厅关于2026年部分
  节假日安排的通知（国办发明电〔2025〕7号，2025年11月4
@@ -164,10 +164,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-02-28@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
-SUMMARY:调休补班·春节（周六上班）
+SUMMARY:调休补班 · 春节（周六上班）
 DESCRIPTION:调休补班提醒：因春节放假调休，本日（2月28日
  ，周六）需上班。\n依据：国务院办公厅关于2026年部分
  节假日安排的通知（国办发明电〔2025〕7号，2025年11月4
@@ -180,10 +180,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-05-09@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
-SUMMARY:调休补班·劳动节（周六上班）
+SUMMARY:调休补班 · 劳动节（周六上班）
 DESCRIPTION:调休补班提醒：因劳动节放假调休，本日（5月9
  日，周六）需上班。\n依据：国务院办公厅关于2026年部
  分节假日安排的通知（国办发明电〔2025〕7号，2025年11
@@ -196,10 +196,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-09-20@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:调休补班·国庆节（周日上班）
+SUMMARY:调休补班 · 国庆节（周日上班）
 DESCRIPTION:调休补班提醒：因国庆节放假调休，本日（9月20
  日，周日）需上班。\n依据：国务院办公厅关于2026年部
  分节假日安排的通知（国办发明电〔2025〕7号，2025年11
@@ -212,10 +212,10 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-makeup-2026-10-10@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:调休补班·国庆节（周六上班）
+SUMMARY:调休补班 · 国庆节（周六上班）
 DESCRIPTION:调休补班提醒：因国庆节放假调休，本日（10月1
  0日，周六）需上班。\n依据：国务院办公厅关于2026年部
  分节假日安排的通知（国办发明电〔2025〕7号，2025年11
@@ -228,14 +228,14 @@ URL:https://www.gov.cn/zhengce/content/202511/content_7047090.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-01-20260105@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260105T082300Z
 DTEND:20260105T085300Z
-SUMMARY:小寒·二十四节气
-DESCRIPTION:2026年小寒·二十四节气\n交节时间：2026年1月5日 
- 16:23（北京时间 UTC+8）\n太阳黄经：285°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小寒 · 二十四节气
+DESCRIPTION:2026年小寒 · 二十四节气\n交节时间：2026年1月5
+ 日 16:23（北京时间 UTC+8）\n太阳黄经：285°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -243,14 +243,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-02-20260120@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260120T014400Z
 DTEND:20260120T021400Z
-SUMMARY:大寒·二十四节气
-DESCRIPTION:2026年大寒·二十四节气\n交节时间：2026年1月20日
-  09:44（北京时间 UTC+8）\n太阳黄经：300°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大寒 · 二十四节气
+DESCRIPTION:2026年大寒 · 二十四节气\n交节时间：2026年1月20
+ 日 09:44（北京时间 UTC+8）\n太阳黄经：300°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -258,14 +258,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-03-20260204@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260203T200200Z
 DTEND:20260203T203200Z
-SUMMARY:立春·二十四节气
-DESCRIPTION:2026年立春·二十四节气\n交节时间：2026年2月4日 
- 04:02（北京时间 UTC+8）\n太阳黄经：315°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立春 · 二十四节气
+DESCRIPTION:2026年立春 · 二十四节气\n交节时间：2026年2月4
+ 日 04:02（北京时间 UTC+8）\n太阳黄经：315°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -273,14 +273,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-04-20260218@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260218T155100Z
 DTEND:20260218T162100Z
-SUMMARY:雨水·二十四节气
-DESCRIPTION:2026年雨水·二十四节气\n交节时间：2026年2月18日
-  23:51（北京时间 UTC+8）\n太阳黄经：330°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:雨水 · 二十四节气
+DESCRIPTION:2026年雨水 · 二十四节气\n交节时间：2026年2月18
+ 日 23:51（北京时间 UTC+8）\n太阳黄经：330°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -288,14 +288,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-05-20260305@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260305T135900Z
 DTEND:20260305T142900Z
-SUMMARY:惊蛰·二十四节气
-DESCRIPTION:2026年惊蛰·二十四节气\n交节时间：2026年3月5日 
- 21:59（北京时间 UTC+8）\n太阳黄经：345°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:惊蛰 · 二十四节气
+DESCRIPTION:2026年惊蛰 · 二十四节气\n交节时间：2026年3月5
+ 日 21:59（北京时间 UTC+8）\n太阳黄经：345°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -303,14 +303,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-06-20260320@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260320T144500Z
 DTEND:20260320T151500Z
-SUMMARY:春分·二十四节气
-DESCRIPTION:2026年春分·二十四节气\n交节时间：2026年3月20日
-  22:45（北京时间 UTC+8）\n太阳黄经：0°\n所属季节：春季
- \n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:春分 · 二十四节气
+DESCRIPTION:2026年春分 · 二十四节气\n交节时间：2026年3月20
+ 日 22:45（北京时间 UTC+8）\n太阳黄经：0°\n所属季节：春
+ 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
+ ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -318,14 +318,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-07-20260405@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260404T184000Z
 DTEND:20260404T191000Z
-SUMMARY:清明·二十四节气
-DESCRIPTION:2026年清明·二十四节气\n交节时间：2026年4月5日 
- 02:40（北京时间 UTC+8）\n太阳黄经：15°\n所属季节：春季
- \n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:清明 · 二十四节气
+DESCRIPTION:2026年清明 · 二十四节气\n交节时间：2026年4月5
+ 日 02:40（北京时间 UTC+8）\n太阳黄经：15°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -333,14 +333,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-08-20260420@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260420T013900Z
 DTEND:20260420T020900Z
-SUMMARY:谷雨·二十四节气
-DESCRIPTION:2026年谷雨·二十四节气\n交节时间：2026年4月20日
-  09:39（北京时间 UTC+8）\n太阳黄经：30°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:谷雨 · 二十四节气
+DESCRIPTION:2026年谷雨 · 二十四节气\n交节时间：2026年4月20
+ 日 09:39（北京时间 UTC+8）\n太阳黄经：30°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -348,14 +348,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-09-20260505@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260505T114800Z
 DTEND:20260505T121800Z
-SUMMARY:立夏·二十四节气
-DESCRIPTION:2026年立夏·二十四节气\n交节时间：2026年5月5日 
- 19:48（北京时间 UTC+8）\n太阳黄经：45°\n所属季节：夏季
- \n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:立夏 · 二十四节气
+DESCRIPTION:2026年立夏 · 二十四节气\n交节时间：2026年5月5
+ 日 19:48（北京时间 UTC+8）\n太阳黄经：45°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -363,14 +363,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-10-20260521@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260521T003600Z
 DTEND:20260521T010600Z
-SUMMARY:小满·二十四节气
-DESCRIPTION:2026年小满·二十四节气\n交节时间：2026年5月21日
-  08:36（北京时间 UTC+8）\n太阳黄经：60°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小满 · 二十四节气
+DESCRIPTION:2026年小满 · 二十四节气\n交节时间：2026年5月21
+ 日 08:36（北京时间 UTC+8）\n太阳黄经：60°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -378,14 +378,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-11-20260605@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260605T154800Z
 DTEND:20260605T161800Z
-SUMMARY:芒种·二十四节气
-DESCRIPTION:2026年芒种·二十四节气\n交节时间：2026年6月5日 
- 23:48（北京时间 UTC+8）\n太阳黄经：75°\n所属季节：夏季
- \n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:芒种 · 二十四节气
+DESCRIPTION:2026年芒种 · 二十四节气\n交节时间：2026年6月5
+ 日 23:48（北京时间 UTC+8）\n太阳黄经：75°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -393,14 +393,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-12-20260621@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260621T082400Z
 DTEND:20260621T085400Z
-SUMMARY:夏至·二十四节气
-DESCRIPTION:2026年夏至·二十四节气\n交节时间：2026年6月21日
-  16:24（北京时间 UTC+8）\n太阳黄经：90°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:夏至 · 二十四节气
+DESCRIPTION:2026年夏至 · 二十四节气\n交节时间：2026年6月21
+ 日 16:24（北京时间 UTC+8）\n太阳黄经：90°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -408,14 +408,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-13-20260707@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260707T015600Z
 DTEND:20260707T022600Z
-SUMMARY:小暑·二十四节气
-DESCRIPTION:2026年小暑·二十四节气\n交节时间：2026年7月7日 
- 09:56（北京时间 UTC+8）\n太阳黄经：105°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小暑 · 二十四节气
+DESCRIPTION:2026年小暑 · 二十四节气\n交节时间：2026年7月7
+ 日 09:56（北京时间 UTC+8）\n太阳黄经：105°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -423,14 +423,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-14-20260723@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260722T191300Z
 DTEND:20260722T194300Z
-SUMMARY:大暑·二十四节气
-DESCRIPTION:2026年大暑·二十四节气\n交节时间：2026年7月23日
-  03:13（北京时间 UTC+8）\n太阳黄经：120°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大暑 · 二十四节气
+DESCRIPTION:2026年大暑 · 二十四节气\n交节时间：2026年7月23
+ 日 03:13（北京时间 UTC+8）\n太阳黄经：120°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -438,14 +438,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-15-20260807@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260807T114200Z
 DTEND:20260807T121200Z
-SUMMARY:立秋·二十四节气
-DESCRIPTION:2026年立秋·二十四节气\n交节时间：2026年8月7日 
- 19:42（北京时间 UTC+8）\n太阳黄经：135°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立秋 · 二十四节气
+DESCRIPTION:2026年立秋 · 二十四节气\n交节时间：2026年8月7
+ 日 19:42（北京时间 UTC+8）\n太阳黄经：135°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -453,14 +453,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-16-20260823@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260823T021800Z
 DTEND:20260823T024800Z
-SUMMARY:处暑·二十四节气
-DESCRIPTION:2026年处暑·二十四节气\n交节时间：2026年8月23日
-  10:18（北京时间 UTC+8）\n太阳黄经：150°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:处暑 · 二十四节气
+DESCRIPTION:2026年处暑 · 二十四节气\n交节时间：2026年8月23
+ 日 10:18（北京时间 UTC+8）\n太阳黄经：150°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -468,14 +468,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-17-20260907@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260907T144100Z
 DTEND:20260907T151100Z
-SUMMARY:白露·二十四节气
-DESCRIPTION:2026年白露·二十四节气\n交节时间：2026年9月7日 
- 22:41（北京时间 UTC+8）\n太阳黄经：165°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:白露 · 二十四节气
+DESCRIPTION:2026年白露 · 二十四节气\n交节时间：2026年9月7
+ 日 22:41（北京时间 UTC+8）\n太阳黄经：165°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -483,14 +483,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-18-20260923@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20260923T000500Z
 DTEND:20260923T003500Z
-SUMMARY:秋分·二十四节气
-DESCRIPTION:2026年秋分·二十四节气\n交节时间：2026年9月23日
-  08:05（北京时间 UTC+8）\n太阳黄经：180°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:秋分 · 二十四节气
+DESCRIPTION:2026年秋分 · 二十四节气\n交节时间：2026年9月23
+ 日 08:05（北京时间 UTC+8）\n太阳黄经：180°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -498,14 +498,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-19-20261008@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261008T062900Z
 DTEND:20261008T065900Z
-SUMMARY:寒露·二十四节气
-DESCRIPTION:2026年寒露·二十四节气\n交节时间：2026年10月8日
-  14:29（北京时间 UTC+8）\n太阳黄经：195°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:寒露 · 二十四节气
+DESCRIPTION:2026年寒露 · 二十四节气\n交节时间：2026年10月8
+ 日 14:29（北京时间 UTC+8）\n太阳黄经：195°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -513,11 +513,11 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-20-20261023@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261023T093700Z
 DTEND:20261023T100700Z
-SUMMARY:霜降·二十四节气
-DESCRIPTION:2026年霜降·二十四节气\n交节时间：2026年10月23
+SUMMARY:霜降 · 二十四节气
+DESCRIPTION:2026年霜降 · 二十四节气\n交节时间：2026年10月23
  日 17:37（北京时间 UTC+8）\n太阳黄经：210°\n所属季节：
  秋季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -528,14 +528,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-21-20261107@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261107T095200Z
 DTEND:20261107T102200Z
-SUMMARY:立冬·二十四节气
-DESCRIPTION:2026年立冬·二十四节气\n交节时间：2026年11月7日
-  17:52（北京时间 UTC+8）\n太阳黄经：225°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立冬 · 二十四节气
+DESCRIPTION:2026年立冬 · 二十四节气\n交节时间：2026年11月7
+ 日 17:52（北京时间 UTC+8）\n太阳黄经：225°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -543,11 +543,11 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-22-20261122@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261122T072300Z
 DTEND:20261122T075300Z
-SUMMARY:小雪·二十四节气
-DESCRIPTION:2026年小雪·二十四节气\n交节时间：2026年11月22
+SUMMARY:小雪 · 二十四节气
+DESCRIPTION:2026年小雪 · 二十四节气\n交节时间：2026年11月22
  日 15:23（北京时间 UTC+8）\n太阳黄经：240°\n所属季节：
  冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -558,14 +558,14 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-23-20261207@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261207T025200Z
 DTEND:20261207T032200Z
-SUMMARY:大雪·二十四节气
-DESCRIPTION:2026年大雪·二十四节气\n交节时间：2026年12月7日
-  10:52（北京时间 UTC+8）\n太阳黄经：255°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大雪 · 二十四节气
+DESCRIPTION:2026年大雪 · 二十四节气\n交节时间：2026年12月7
+ 日 10:52（北京时间 UTC+8）\n太阳黄经：255°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -573,11 +573,11 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2026-term-24-20261222@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20261221T205000Z
 DTEND:20261221T212000Z
-SUMMARY:冬至·二十四节气
-DESCRIPTION:2026年冬至·二十四节气\n交节时间：2026年12月22
+SUMMARY:冬至 · 二十四节气
+DESCRIPTION:2026年冬至 · 二十四节气\n交节时间：2026年12月22
  日 04:50（北京时间 UTC+8）\n太阳黄经：270°\n所属季节：
  冬季\n交节时刻参考：https://jieqi.bmcx.com/2026__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -588,10 +588,10 @@ URL:https://jieqi.bmcx.com/2026__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260214-valentine's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
-SUMMARY:情人节·Valentine's Day
+SUMMARY:情人节 · Valentine's Day
 DESCRIPTION:2026年情人节（Valentine's Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -600,10 +600,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260308-international-women's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
-SUMMARY:国际妇女节·International Women's Day
+SUMMARY:国际妇女节 · International Women's Day
 DESCRIPTION:2026年国际妇女节（International Women's Day）\n类别
  ：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -612,10 +612,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260317-st.-patrick's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:圣帕特里克节·St. Patrick's Day
+SUMMARY:圣帕特里克节 · St. Patrick's Day
 DESCRIPTION:2026年圣帕特里克节（St. Patrick's Day）\n类别：世
  界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -624,10 +624,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260401-april-fools'-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:愚人节·April Fools' Day
+SUMMARY:愚人节 · April Fools' Day
 DESCRIPTION:2026年愚人节（April Fools' Day）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -636,10 +636,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260403-good-friday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
-SUMMARY:耶稣受难日·Good Friday
+SUMMARY:耶稣受难日 · Good Friday
 DESCRIPTION:2026年耶稣受难日（Good Friday）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -648,10 +648,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260405-easter-sunday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
-SUMMARY:复活节·Easter Sunday
+SUMMARY:复活节 · Easter Sunday
 DESCRIPTION:2026年复活节（Easter Sunday）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -660,10 +660,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260422-earth-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
-SUMMARY:世界地球日·Earth Day
+SUMMARY:世界地球日 · Earth Day
 DESCRIPTION:2026年世界地球日（Earth Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -672,10 +672,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260510-mother's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
-SUMMARY:母亲节·Mother's Day
+SUMMARY:母亲节 · Mother's Day
 DESCRIPTION:2026年母亲节（Mother's Day）\n5月第二个星期日\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -685,10 +685,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260601-international-children's-day@github.com/passerby233
  3
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
-SUMMARY:国际儿童节·International Children's Day
+SUMMARY:国际儿童节 · International Children's Day
 DESCRIPTION:2026年国际儿童节（International Children's Day）\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -697,10 +697,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260621-father's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
-SUMMARY:父亲节·Father's Day
+SUMMARY:父亲节 · Father's Day
 DESCRIPTION:2026年父亲节（Father's Day）\n6月第三个星期日\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -709,10 +709,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20260921-international-day-of-peace@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
-SUMMARY:国际和平日·International Day of Peace
+SUMMARY:国际和平日 · International Day of Peace
 DESCRIPTION:2026年国际和平日（International Day of Peace）\n类别
  ：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -721,10 +721,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261031-halloween@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:万圣节前夜·Halloween
+SUMMARY:万圣节前夜 · Halloween
 DESCRIPTION:2026年万圣节前夜（Halloween）\n通常所称的“万圣
  节”\n类别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -733,10 +733,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261101-all-saints'-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:万圣节（诸圣节）·All Saints' Day
+SUMMARY:万圣节（诸圣节） · All Saints' Day
 DESCRIPTION:2026年万圣节（诸圣节）（All Saints' Day）\n类别：
  世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -745,10 +745,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261126-thanksgiving-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-SUMMARY:感恩节·Thanksgiving Day
+SUMMARY:感恩节 · Thanksgiving Day
 DESCRIPTION:2026年感恩节（Thanksgiving Day）\n11月第四个星期四
  （美国）\n类别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -757,10 +757,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261127-black-friday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:黑色星期五·Black Friday
+SUMMARY:黑色星期五 · Black Friday
 DESCRIPTION:2026年黑色星期五（Black Friday）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -769,10 +769,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261224-christmas-eve@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:平安夜·Christmas Eve
+SUMMARY:平安夜 · Christmas Eve
 DESCRIPTION:2026年平安夜（Christmas Eve）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -781,10 +781,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261225-christmas-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:圣诞节·Christmas Day
+SUMMARY:圣诞节 · Christmas Day
 DESCRIPTION:2026年圣诞节（Christmas Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -793,10 +793,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261226-boxing-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:节礼日·Boxing Day
+SUMMARY:节礼日 · Boxing Day
 DESCRIPTION:2026年节礼日（Boxing Day）\n类别：世界主要节日 /
   国际或民俗纪念日
 CATEGORIES:世界节日
@@ -805,10 +805,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2026-20261231-new-year's-eve@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:跨年夜·New Year's Eve
+SUMMARY:跨年夜 · New Year's Eve
 DESCRIPTION:2026年跨年夜（New Year's Eve）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -817,10 +817,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-01-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
-SUMMARY:元旦·放假
+SUMMARY:元旦 · 放假
 DESCRIPTION:2027年元旦放假：1月1日（周五）至1月3日（周日
  ），共3天。\n官方安排：1月1日（周五）至3日（周日）
  放假，共3天。\n依据：国务院办公厅关于2027年部分节假
@@ -833,10 +833,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-02-05@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270214
-SUMMARY:春节·放假
+SUMMARY:春节 · 放假
 DESCRIPTION:2027年春节放假：2月5日（周五）至2月13日（周六
  ），共9天。\n官方安排：2月5日（农历除夕、周五）至13
  日（农历正月初八、周六）放假调休，共9天。1月31日（
@@ -851,10 +851,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-04-03@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270406
-SUMMARY:清明节·放假
+SUMMARY:清明节 · 放假
 DESCRIPTION:2027年清明节放假：4月3日（周六）至4月5日（周
  一），共3天。\n官方安排：4月3日（周六）至5日（周一
  ）放假，共3天。\n依据：国务院办公厅关于2027年部分节
@@ -868,10 +868,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-05-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270506
-SUMMARY:劳动节·放假
+SUMMARY:劳动节 · 放假
 DESCRIPTION:2027年劳动节放假：5月1日（周六）至5月5日（周
  三），共5天。\n官方安排：5月1日（周六）至5日（周三
  ）放假调休，共5天。5月8日（周六）上班。\n依据：国
@@ -885,10 +885,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-06-09@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
-SUMMARY:端午节·放假
+SUMMARY:端午节 · 放假
 DESCRIPTION:2027年端午节放假：6月9日（周三）至6月9日（周
  三），共1天。\n官方安排：6月9日（周三）放假，共1天
  。\n依据：国务院办公厅关于2027年部分节假日安排的通
@@ -901,10 +901,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-09-15@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:中秋节·放假
+SUMMARY:中秋节 · 放假
 DESCRIPTION:2027年中秋节放假：9月15日（周三）至9月15日（
  周三），共1天。\n官方安排：9月15日（周三）放假，共1
  天。\n依据：国务院办公厅关于2027年部分节假日安排的
@@ -917,10 +917,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-holiday-2027-10-01@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271008
-SUMMARY:国庆节·放假
+SUMMARY:国庆节 · 放假
 DESCRIPTION:2027年国庆节放假：10月1日（周五）至10月7日（
  周四），共7天。\n官方安排：10月1日（周五）至7日（周
  四）放假调休，共7天。9月26日（周日）、10月9日（周六
@@ -934,10 +934,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-makeup-2027-01-31@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:调休补班·春节（周日上班）
+SUMMARY:调休补班 · 春节（周日上班）
 DESCRIPTION:调休补班提醒：因春节放假调休，本日（1月31日
  ，周日）需上班。\n依据：国务院办公厅关于2027年部分
  节假日安排的通知（国办发明电〔2026〕10号，2026年11月5
@@ -950,10 +950,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-makeup-2027-02-14@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:调休补班·春节（周日上班）
+SUMMARY:调休补班 · 春节（周日上班）
 DESCRIPTION:调休补班提醒：因春节放假调休，本日（2月14日
  ，周日）需上班。\n依据：国务院办公厅关于2027年部分
  节假日安排的通知（国办发明电〔2026〕10号，2026年11月5
@@ -966,10 +966,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-makeup-2027-05-08@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:调休补班·劳动节（周六上班）
+SUMMARY:调休补班 · 劳动节（周六上班）
 DESCRIPTION:调休补班提醒：因劳动节放假调休，本日（5月8
  日，周六）需上班。\n依据：国务院办公厅关于2027年部
  分节假日安排的通知（国办发明电〔2026〕10号，2026年11
@@ -982,10 +982,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-makeup-2027-09-26@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:调休补班·国庆节（周日上班）
+SUMMARY:调休补班 · 国庆节（周日上班）
 DESCRIPTION:调休补班提醒：因国庆节放假调休，本日（9月26
  日，周日）需上班。\n依据：国务院办公厅关于2027年部
  分节假日安排的通知（国办发明电〔2026〕10号，2026年11
@@ -998,10 +998,10 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-makeup-2027-10-09@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-SUMMARY:调休补班·国庆节（周六上班）
+SUMMARY:调休补班 · 国庆节（周六上班）
 DESCRIPTION:调休补班提醒：因国庆节放假调休，本日（10月9
  日，周六）需上班。\n依据：国务院办公厅关于2027年部
  分节假日安排的通知（国办发明电〔2026〕10号，2026年11
@@ -1014,14 +1014,14 @@ URL:https://www.gov.cn/zhengce/content/202611/content_7085101.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-01-20270105@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270105T140900Z
 DTEND:20270105T143900Z
-SUMMARY:小寒·二十四节气
-DESCRIPTION:2027年小寒·二十四节气\n交节时间：2027年1月5日 
- 22:09（北京时间 UTC+8）\n太阳黄经：285°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小寒 · 二十四节气
+DESCRIPTION:2027年小寒 · 二十四节气\n交节时间：2027年1月5
+ 日 22:09（北京时间 UTC+8）\n太阳黄经：285°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1029,14 +1029,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-02-20270120@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270120T072900Z
 DTEND:20270120T075900Z
-SUMMARY:大寒·二十四节气
-DESCRIPTION:2027年大寒·二十四节气\n交节时间：2027年1月20日
-  15:29（北京时间 UTC+8）\n太阳黄经：300°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大寒 · 二十四节气
+DESCRIPTION:2027年大寒 · 二十四节气\n交节时间：2027年1月20
+ 日 15:29（北京时间 UTC+8）\n太阳黄经：300°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1044,14 +1044,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-03-20270204@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270204T014600Z
 DTEND:20270204T021600Z
-SUMMARY:立春·二十四节气
-DESCRIPTION:2027年立春·二十四节气\n交节时间：2027年2月4日 
- 09:46（北京时间 UTC+8）\n太阳黄经：315°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立春 · 二十四节气
+DESCRIPTION:2027年立春 · 二十四节气\n交节时间：2027年2月4
+ 日 09:46（北京时间 UTC+8）\n太阳黄经：315°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1059,14 +1059,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-04-20270219@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270218T213300Z
 DTEND:20270218T220300Z
-SUMMARY:雨水·二十四节气
-DESCRIPTION:2027年雨水·二十四节气\n交节时间：2027年2月19日
-  05:33（北京时间 UTC+8）\n太阳黄经：330°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:雨水 · 二十四节气
+DESCRIPTION:2027年雨水 · 二十四节气\n交节时间：2027年2月19
+ 日 05:33（北京时间 UTC+8）\n太阳黄经：330°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1074,14 +1074,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-05-20270306@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270305T193900Z
 DTEND:20270305T200900Z
-SUMMARY:惊蛰·二十四节气
-DESCRIPTION:2027年惊蛰·二十四节气\n交节时间：2027年3月6日 
- 03:39（北京时间 UTC+8）\n太阳黄经：345°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:惊蛰 · 二十四节气
+DESCRIPTION:2027年惊蛰 · 二十四节气\n交节时间：2027年3月6
+ 日 03:39（北京时间 UTC+8）\n太阳黄经：345°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1089,14 +1089,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-06-20270321@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270320T202400Z
 DTEND:20270320T205400Z
-SUMMARY:春分·二十四节气
-DESCRIPTION:2027年春分·二十四节气\n交节时间：2027年3月21日
-  04:24（北京时间 UTC+8）\n太阳黄经：0°\n所属季节：春季
- \n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:春分 · 二十四节气
+DESCRIPTION:2027年春分 · 二十四节气\n交节时间：2027年3月21
+ 日 04:24（北京时间 UTC+8）\n太阳黄经：0°\n所属季节：春
+ 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
+ ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1104,14 +1104,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-07-20270405@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270405T001700Z
 DTEND:20270405T004700Z
-SUMMARY:清明·二十四节气
-DESCRIPTION:2027年清明·二十四节气\n交节时间：2027年4月5日 
- 08:17（北京时间 UTC+8）\n太阳黄经：15°\n所属季节：春季
- \n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:清明 · 二十四节气
+DESCRIPTION:2027年清明 · 二十四节气\n交节时间：2027年4月5
+ 日 08:17（北京时间 UTC+8）\n太阳黄经：15°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1119,14 +1119,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-08-20270420@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270420T071700Z
 DTEND:20270420T074700Z
-SUMMARY:谷雨·二十四节气
-DESCRIPTION:2027年谷雨·二十四节气\n交节时间：2027年4月20日
-  15:17（北京时间 UTC+8）\n太阳黄经：30°\n所属季节：春
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:谷雨 · 二十四节气
+DESCRIPTION:2027年谷雨 · 二十四节气\n交节时间：2027年4月20
+ 日 15:17（北京时间 UTC+8）\n太阳黄经：30°\n所属季节：
+ 春季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1134,14 +1134,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-09-20270506@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270505T172500Z
 DTEND:20270505T175500Z
-SUMMARY:立夏·二十四节气
-DESCRIPTION:2027年立夏·二十四节气\n交节时间：2027年5月6日 
- 01:25（北京时间 UTC+8）\n太阳黄经：45°\n所属季节：夏季
- \n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:立夏 · 二十四节气
+DESCRIPTION:2027年立夏 · 二十四节气\n交节时间：2027年5月6
+ 日 01:25（北京时间 UTC+8）\n太阳黄经：45°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1149,14 +1149,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-10-20270521@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270521T061800Z
 DTEND:20270521T064800Z
-SUMMARY:小满·二十四节气
-DESCRIPTION:2027年小满·二十四节气\n交节时间：2027年5月21日
-  14:18（北京时间 UTC+8）\n太阳黄经：60°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小满 · 二十四节气
+DESCRIPTION:2027年小满 · 二十四节气\n交节时间：2027年5月21
+ 日 14:18（北京时间 UTC+8）\n太阳黄经：60°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1164,14 +1164,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-11-20270606@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270605T212500Z
 DTEND:20270605T215500Z
-SUMMARY:芒种·二十四节气
-DESCRIPTION:2027年芒种·二十四节气\n交节时间：2027年6月6日 
- 05:25（北京时间 UTC+8）\n太阳黄经：75°\n所属季节：夏季
- \n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.ca 
- 交叉核对
+SUMMARY:芒种 · 二十四节气
+DESCRIPTION:2027年芒种 · 二十四节气\n交节时间：2027年6月6
+ 日 05:25（北京时间 UTC+8）\n太阳黄经：75°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1179,14 +1179,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-12-20270621@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270621T141000Z
 DTEND:20270621T144000Z
-SUMMARY:夏至·二十四节气
-DESCRIPTION:2027年夏至·二十四节气\n交节时间：2027年6月21日
-  22:10（北京时间 UTC+8）\n太阳黄经：90°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:夏至 · 二十四节气
+DESCRIPTION:2027年夏至 · 二十四节气\n交节时间：2027年6月21
+ 日 22:10（北京时间 UTC+8）\n太阳黄经：90°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1194,14 +1194,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-13-20270707@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270707T073700Z
 DTEND:20270707T080700Z
-SUMMARY:小暑·二十四节气
-DESCRIPTION:2027年小暑·二十四节气\n交节时间：2027年7月7日 
- 15:37（北京时间 UTC+8）\n太阳黄经：105°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:小暑 · 二十四节气
+DESCRIPTION:2027年小暑 · 二十四节气\n交节时间：2027年7月7
+ 日 15:37（北京时间 UTC+8）\n太阳黄经：105°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1209,14 +1209,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-14-20270723@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270723T010400Z
 DTEND:20270723T013400Z
-SUMMARY:大暑·二十四节气
-DESCRIPTION:2027年大暑·二十四节气\n交节时间：2027年7月23日
-  09:04（北京时间 UTC+8）\n太阳黄经：120°\n所属季节：夏
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大暑 · 二十四节气
+DESCRIPTION:2027年大暑 · 二十四节气\n交节时间：2027年7月23
+ 日 09:04（北京时间 UTC+8）\n太阳黄经：120°\n所属季节：
+ 夏季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1224,14 +1224,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-15-20270808@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270807T172600Z
 DTEND:20270807T175600Z
-SUMMARY:立秋·二十四节气
-DESCRIPTION:2027年立秋·二十四节气\n交节时间：2027年8月8日 
- 01:26（北京时间 UTC+8）\n太阳黄经：135°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立秋 · 二十四节气
+DESCRIPTION:2027年立秋 · 二十四节气\n交节时间：2027年8月8
+ 日 01:26（北京时间 UTC+8）\n太阳黄经：135°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1239,14 +1239,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-16-20270823@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270823T081400Z
 DTEND:20270823T084400Z
-SUMMARY:处暑·二十四节气
-DESCRIPTION:2027年处暑·二十四节气\n交节时间：2027年8月23日
-  16:14（北京时间 UTC+8）\n太阳黄经：150°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:处暑 · 二十四节气
+DESCRIPTION:2027年处暑 · 二十四节气\n交节时间：2027年8月23
+ 日 16:14（北京时间 UTC+8）\n太阳黄经：150°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1254,14 +1254,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-17-20270908@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270907T202800Z
 DTEND:20270907T205800Z
-SUMMARY:白露·二十四节气
-DESCRIPTION:2027年白露·二十四节气\n交节时间：2027年9月8日 
- 04:28（北京时间 UTC+8）\n太阳黄经：165°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:白露 · 二十四节气
+DESCRIPTION:2027年白露 · 二十四节气\n交节时间：2027年9月8
+ 日 04:28（北京时间 UTC+8）\n太阳黄经：165°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1269,14 +1269,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-18-20270923@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20270923T060100Z
 DTEND:20270923T063100Z
-SUMMARY:秋分·二十四节气
-DESCRIPTION:2027年秋分·二十四节气\n交节时间：2027年9月23日
-  14:01（北京时间 UTC+8）\n太阳黄经：180°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:秋分 · 二十四节气
+DESCRIPTION:2027年秋分 · 二十四节气\n交节时间：2027年9月23
+ 日 14:01（北京时间 UTC+8）\n太阳黄经：180°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1284,14 +1284,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-19-20271008@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271008T121700Z
 DTEND:20271008T124700Z
-SUMMARY:寒露·二十四节气
-DESCRIPTION:2027年寒露·二十四节气\n交节时间：2027年10月8日
-  20:17（北京时间 UTC+8）\n太阳黄经：195°\n所属季节：秋
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:寒露 · 二十四节气
+DESCRIPTION:2027年寒露 · 二十四节气\n交节时间：2027年10月8
+ 日 20:17（北京时间 UTC+8）\n太阳黄经：195°\n所属季节：
+ 秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1299,11 +1299,11 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-20-20271023@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271023T153200Z
 DTEND:20271023T160200Z
-SUMMARY:霜降·二十四节气
-DESCRIPTION:2027年霜降·二十四节气\n交节时间：2027年10月23
+SUMMARY:霜降 · 二十四节气
+DESCRIPTION:2027年霜降 · 二十四节气\n交节时间：2027年10月23
  日 23:32（北京时间 UTC+8）\n太阳黄经：210°\n所属季节：
  秋季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -1314,14 +1314,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-21-20271107@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271107T153800Z
 DTEND:20271107T160800Z
-SUMMARY:立冬·二十四节气
-DESCRIPTION:2027年立冬·二十四节气\n交节时间：2027年11月7日
-  23:38（北京时间 UTC+8）\n太阳黄经：225°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:立冬 · 二十四节气
+DESCRIPTION:2027年立冬 · 二十四节气\n交节时间：2027年11月7
+ 日 23:38（北京时间 UTC+8）\n太阳黄经：225°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1329,11 +1329,11 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-22-20271122@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271122T131600Z
 DTEND:20271122T134600Z
-SUMMARY:小雪·二十四节气
-DESCRIPTION:2027年小雪·二十四节气\n交节时间：2027年11月22
+SUMMARY:小雪 · 二十四节气
+DESCRIPTION:2027年小雪 · 二十四节气\n交节时间：2027年11月22
  日 21:16（北京时间 UTC+8）\n太阳黄经：240°\n所属季节：
  冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -1344,14 +1344,14 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-23-20271207@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271207T083700Z
 DTEND:20271207T090700Z
-SUMMARY:大雪·二十四节气
-DESCRIPTION:2027年大雪·二十四节气\n交节时间：2027年12月7日
-  16:37（北京时间 UTC+8）\n太阳黄经：255°\n所属季节：冬
- 季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicvic.
- ca 交叉核对
+SUMMARY:大雪 · 二十四节气
+DESCRIPTION:2027年大雪 · 二十四节气\n交节时间：2027年12月7
+ 日 16:37（北京时间 UTC+8）\n太阳黄经：255°\n所属季节：
+ 冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
+ ic.ca 交叉核对
 CATEGORIES:二十四节气,节令
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1359,11 +1359,11 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:cn-2027-term-24-20271222@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART:20271222T024200Z
 DTEND:20271222T031200Z
-SUMMARY:冬至·二十四节气
-DESCRIPTION:2027年冬至·二十四节气\n交节时间：2027年12月22
+SUMMARY:冬至 · 二十四节气
+DESCRIPTION:2027年冬至 · 二十四节气\n交节时间：2027年12月22
  日 10:42（北京时间 UTC+8）\n太阳黄经：270°\n所属季节：
  冬季\n交节时刻参考：https://jieqi.bmcx.com/2027__jieqi/ 与 vicv
  ic.ca 交叉核对
@@ -1374,10 +1374,10 @@ URL:https://jieqi.bmcx.com/2027__jieqi/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270214-valentine's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:情人节·Valentine's Day
+SUMMARY:情人节 · Valentine's Day
 DESCRIPTION:2027年情人节（Valentine's Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1386,10 +1386,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270308-international-women's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:国际妇女节·International Women's Day
+SUMMARY:国际妇女节 · International Women's Day
 DESCRIPTION:2027年国际妇女节（International Women's Day）\n类别
  ：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1398,10 +1398,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270317-st.-patrick's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:圣帕特里克节·St. Patrick's Day
+SUMMARY:圣帕特里克节 · St. Patrick's Day
 DESCRIPTION:2027年圣帕特里克节（St. Patrick's Day）\n类别：世
  界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1410,10 +1410,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270326-good-friday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:耶稣受难日·Good Friday
+SUMMARY:耶稣受难日 · Good Friday
 DESCRIPTION:2027年耶稣受难日（Good Friday）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1422,10 +1422,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270328-easter-sunday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:复活节·Easter Sunday
+SUMMARY:复活节 · Easter Sunday
 DESCRIPTION:2027年复活节（Easter Sunday）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1434,10 +1434,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270401-april-fools'-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-SUMMARY:愚人节·April Fools' Day
+SUMMARY:愚人节 · April Fools' Day
 DESCRIPTION:2027年愚人节（April Fools' Day）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1446,10 +1446,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270422-earth-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:世界地球日·Earth Day
+SUMMARY:世界地球日 · Earth Day
 DESCRIPTION:2027年世界地球日（Earth Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1458,10 +1458,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270509-mother's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:母亲节·Mother's Day
+SUMMARY:母亲节 · Mother's Day
 DESCRIPTION:2027年母亲节（Mother's Day）\n5月第二个星期日\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1471,10 +1471,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270601-international-children's-day@github.com/passerby233
  3
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:国际儿童节·International Children's Day
+SUMMARY:国际儿童节 · International Children's Day
 DESCRIPTION:2027年国际儿童节（International Children's Day）\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1483,10 +1483,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270620-father's-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
-SUMMARY:父亲节·Father's Day
+SUMMARY:父亲节 · Father's Day
 DESCRIPTION:2027年父亲节（Father's Day）\n6月第三个星期日\n类
  别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1495,10 +1495,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20270921-international-day-of-peace@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
-SUMMARY:国际和平日·International Day of Peace
+SUMMARY:国际和平日 · International Day of Peace
 DESCRIPTION:2027年国际和平日（International Day of Peace）\n类别
  ：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1507,10 +1507,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271031-halloween@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
-SUMMARY:万圣节前夜·Halloween
+SUMMARY:万圣节前夜 · Halloween
 DESCRIPTION:2027年万圣节前夜（Halloween）\n通常所称的“万圣
  节”\n类别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1519,10 +1519,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271101-all-saints'-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
-SUMMARY:万圣节（诸圣节）·All Saints' Day
+SUMMARY:万圣节（诸圣节） · All Saints' Day
 DESCRIPTION:2027年万圣节（诸圣节）（All Saints' Day）\n类别：
  世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1531,10 +1531,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271125-thanksgiving-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
-SUMMARY:感恩节·Thanksgiving Day
+SUMMARY:感恩节 · Thanksgiving Day
 DESCRIPTION:2027年感恩节（Thanksgiving Day）\n11月第四个星期四
  （美国）\n类别：世界主要节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1543,10 +1543,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271126-black-friday@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
-SUMMARY:黑色星期五·Black Friday
+SUMMARY:黑色星期五 · Black Friday
 DESCRIPTION:2027年黑色星期五（Black Friday）\n类别：世界主要
  节日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1555,10 +1555,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271224-christmas-eve@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
-SUMMARY:平安夜·Christmas Eve
+SUMMARY:平安夜 · Christmas Eve
 DESCRIPTION:2027年平安夜（Christmas Eve）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1567,10 +1567,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271225-christmas-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
-SUMMARY:圣诞节·Christmas Day
+SUMMARY:圣诞节 · Christmas Day
 DESCRIPTION:2027年圣诞节（Christmas Day）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1579,10 +1579,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271226-boxing-day@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
-SUMMARY:节礼日·Boxing Day
+SUMMARY:节礼日 · Boxing Day
 DESCRIPTION:2027年节礼日（Boxing Day）\n类别：世界主要节日 /
   国际或民俗纪念日
 CATEGORIES:世界节日
@@ -1591,10 +1591,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:world-2027-20271231-new-year's-eve@github.com/passerby2333
-DTSTAMP:20261227T125931Z
+DTSTAMP:20261227T130323Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
-SUMMARY:跨年夜·New Year's Eve
+SUMMARY:跨年夜 · New Year's Eve
 DESCRIPTION:2027年跨年夜（New Year's Eve）\n类别：世界主要节
  日 / 国际或民俗纪念日
 CATEGORIES:世界节日
